@@ -1,0 +1,45 @@
+    <br><br><br><br>
+    <div class="containeralooma" id="contact">
+        <section class="boxalooma">
+        <div class="row">
+            <div class="col-12">
+                <h2 class="template4 h2alooma" style="margin-left: 400px; font-size: larger; font-family: Verdana, Geneva, Tahoma, sans-serif;">Frequently Asked Questions</h2>
+                <h4 class="template4 palooma" style="font-size:large;">What makes your "system" different from just renting a dumpster from anyone?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">The system is the whole process. It’s our logistical expertise in planning placement at complex venues, our commitment to on-time delivery and swaps that don't disrupt your workflow, our clear communication, and our professional-grade equipment. The dumpster is the tool; our reliability is the system.</p>
+                <h4 class="template4 palooma" style="font-size:large;">We're a warehouse that operates 24/7. Can you work around our shipping and receiving schedule?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Absolutely. We specialize in creating custom logistical plans for active commercial and industrial sites. We will work with your operations manager to schedule our services for off-peak hours to ensure we never interfere with your core business flow.</p>
+                <h4 class="template4 palooma" style="font-size:large;">For a multi-day festival, what is your swap-out or "dump and return" process?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Our system is designed for continuous service. For multi-day events, you will be assigned a dedicated account representative. You simply call or text them when a roll off container is approaching capacity, and we will dispatch a truck to swap the full container with a fresh, empty one, typically within 24 hours.</p>
+                <h4 class="template4 palooma" style="font-size:large;">How do you handle waste disposal for a large event with thousands of people?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">The key is a multi-container system. We will work with your event map and projected attendance to strategically place multiple large dumpster rental units in various service areas. This decentralizes the collection process for your cleanup crew and prevents any single point from becoming overwhelmed.</p>
+                <div class="callalooma mx-auto"><a href="tel:820-218-6680">Click Here To Call Us (820) 218-6680</a></div>
+            </div>
+        </div>
+        </section>
+    </div>
+
+
+    <br><br><br><br>
+    <div class="containeralooma">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">#State Insights: Population,<br> Zip Codes, Influence, and Service Areas</h2>
+        <p>aloomaidcontentscity</p>
+        <p style="color:black;">Zip Codes in #State that we also serve: <i>aloomaidzip</i></p>
+        </section>
+    </div>
+
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">Cities Close To #State That We Also Serve</h2>
+        <div class="row">
+            aloomaidcitycloseto
+        </div>
+        <br><br>
+        aloomaidembeddedmap
+        </section>
+    </div>
